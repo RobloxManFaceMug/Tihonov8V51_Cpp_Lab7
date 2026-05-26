@@ -1,0 +1,11 @@
+C:/ProgramLab7/ctest/build/CMakeFiles/package.dir
+C:/ProgramLab7/ctest/build/CMakeFiles/package_source.dir
+C:/ProgramLab7/ctest/build/CMakeFiles/test.dir
+C:/ProgramLab7/ctest/build/CMakeFiles/edit_cache.dir
+C:/ProgramLab7/ctest/build/CMakeFiles/rebuild_cache.dir
+C:/ProgramLab7/ctest/build/tests/CMakeFiles/test_task2.dir
+C:/ProgramLab7/ctest/build/tests/CMakeFiles/package.dir
+C:/ProgramLab7/ctest/build/tests/CMakeFiles/package_source.dir
+C:/ProgramLab7/ctest/build/tests/CMakeFiles/test.dir
+C:/ProgramLab7/ctest/build/tests/CMakeFiles/edit_cache.dir
+C:/ProgramLab7/ctest/build/tests/CMakeFiles/rebuild_cache.dir

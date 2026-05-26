@@ -1,0 +1,14 @@
+[
+{
+  "directory": "C:/ProgramLab7/asserting/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -g -o CMakeFiles\\asserting.dir\\main.cpp.obj -c C:\\ProgramLab7\\asserting\\main.cpp",
+  "file": "C:/ProgramLab7/asserting/main.cpp",
+  "output": "C:/ProgramLab7/asserting/build/CMakeFiles/asserting.dir/main.cpp.obj"
+},
+{
+  "directory": "C:/ProgramLab7/asserting/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -g -o CMakeFiles\\asserting.dir\\broom.cpp.obj -c C:\\ProgramLab7\\asserting\\broom.cpp",
+  "file": "C:/ProgramLab7/asserting/broom.cpp",
+  "output": "C:/ProgramLab7/asserting/build/CMakeFiles/asserting.dir/broom.cpp.obj"
+}
+]

@@ -1,0 +1,6 @@
+# ninja log v7
+299	408	8012248981822982	numero_dos.exe	98d18a977a19c769
+8	24	8014871363057554	C:/ProgramLab7/ctest/build/CMakeFiles/cmake.verify_globs	8e5c9b651f4b9c1f
+26	145	8014846504393850	tests/CMakeFiles/test_task2.dir/test_task2.cpp.obj	a08c22e3e12fb9d5
+28	266	8014846504410188	tests/CMakeFiles/test_task2.dir/__/movin.cpp.obj	6a382a932fd6cec4
+267	329	8014846506802585	tests/test_task2.exe	13191ae8930a41d7

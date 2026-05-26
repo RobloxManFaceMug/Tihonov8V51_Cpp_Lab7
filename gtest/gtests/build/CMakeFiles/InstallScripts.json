@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/ProgramLab7/gtest/tests/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

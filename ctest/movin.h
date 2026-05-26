@@ -1,0 +1,1 @@
+bool movin(int sx, int sy, int fx, int fy, int t);

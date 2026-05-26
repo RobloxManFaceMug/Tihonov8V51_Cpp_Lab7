@@ -1,0 +1,68 @@
+[
+{
+  "directory": "C:/ProgramLab7/gtest/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -IC:/ProgramLab7/gtest/../tasks/№3 -IC:/ProgramLab7/gtest/../tasks/№4 -IC:/ProgramLab7/gtest/../tasks/№5 -IC:/ProgramLab7/gtest/../tasks/№6 -IC:/ProgramLab7/gtest/../tasks/№7 -IC:/ProgramLab7/gtest/../tasks/№8 -g -std=gnu++17 -Wall -Wextra -pedantic -Werror -g -o gtests\\CMakeFiles\\tasks.dir\\__\\tasks\\№3\\StringsOrSomething.cpp.obj -c C:\\ProgramLab7\\gtest\\tasks\\№3\\StringsOrSomething.cpp",
+  "file": "C:/ProgramLab7/gtest/tasks/№3/StringsOrSomething.cpp",
+  "output": "C:/ProgramLab7/gtest/build/gtests/CMakeFiles/tasks.dir/__/tasks/№3/StringsOrSomething.cpp.obj"
+},
+{
+  "directory": "C:/ProgramLab7/gtest/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -IC:/ProgramLab7/gtest/../tasks/№3 -IC:/ProgramLab7/gtest/../tasks/№4 -IC:/ProgramLab7/gtest/../tasks/№5 -IC:/ProgramLab7/gtest/../tasks/№6 -IC:/ProgramLab7/gtest/../tasks/№7 -IC:/ProgramLab7/gtest/../tasks/№8 -g -std=gnu++17 -Wall -Wextra -pedantic -Werror -g -o gtests\\CMakeFiles\\tasks.dir\\__\\tasks\\№4\\DeltaTime.cpp.obj -c C:\\ProgramLab7\\gtest\\tasks\\№4\\DeltaTime.cpp",
+  "file": "C:/ProgramLab7/gtest/tasks/№4/DeltaTime.cpp",
+  "output": "C:/ProgramLab7/gtest/build/gtests/CMakeFiles/tasks.dir/__/tasks/№4/DeltaTime.cpp.obj"
+},
+{
+  "directory": "C:/ProgramLab7/gtest/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -IC:/ProgramLab7/gtest/../tasks/№3 -IC:/ProgramLab7/gtest/../tasks/№4 -IC:/ProgramLab7/gtest/../tasks/№5 -IC:/ProgramLab7/gtest/../tasks/№6 -IC:/ProgramLab7/gtest/../tasks/№7 -IC:/ProgramLab7/gtest/../tasks/№8 -g -std=gnu++17 -Wall -Wextra -pedantic -Werror -g -o gtests\\CMakeFiles\\tasks.dir\\__\\tasks\\№5\\Movin2ElectricBoogaloo.cpp.obj -c C:\\ProgramLab7\\gtest\\tasks\\№5\\Movin2ElectricBoogaloo.cpp",
+  "file": "C:/ProgramLab7/gtest/tasks/№5/Movin2ElectricBoogaloo.cpp",
+  "output": "C:/ProgramLab7/gtest/build/gtests/CMakeFiles/tasks.dir/__/tasks/№5/Movin2ElectricBoogaloo.cpp.obj"
+},
+{
+  "directory": "C:/ProgramLab7/gtest/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -IC:/ProgramLab7/gtest/../tasks/№3 -IC:/ProgramLab7/gtest/../tasks/№4 -IC:/ProgramLab7/gtest/../tasks/№5 -IC:/ProgramLab7/gtest/../tasks/№6 -IC:/ProgramLab7/gtest/../tasks/№7 -IC:/ProgramLab7/gtest/../tasks/№8 -g -std=gnu++17 -Wall -Wextra -pedantic -Werror -g -o gtests\\CMakeFiles\\tasks.dir\\__\\tasks\\№6\\CountWithStrings.cpp.obj -c C:\\ProgramLab7\\gtest\\tasks\\№6\\CountWithStrings.cpp",
+  "file": "C:/ProgramLab7/gtest/tasks/№6/CountWithStrings.cpp",
+  "output": "C:/ProgramLab7/gtest/build/gtests/CMakeFiles/tasks.dir/__/tasks/№6/CountWithStrings.cpp.obj"
+},
+{
+  "directory": "C:/ProgramLab7/gtest/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -IC:/ProgramLab7/gtest/../tasks/№3 -IC:/ProgramLab7/gtest/../tasks/№4 -IC:/ProgramLab7/gtest/../tasks/№5 -IC:/ProgramLab7/gtest/../tasks/№6 -IC:/ProgramLab7/gtest/../tasks/№7 -IC:/ProgramLab7/gtest/../tasks/№8 -g -std=gnu++17 -Wall -Wextra -pedantic -Werror -g -o gtests\\CMakeFiles\\tasks.dir\\__\\tasks\\№7\\BeepBoop.cpp.obj -c C:\\ProgramLab7\\gtest\\tasks\\№7\\BeepBoop.cpp",
+  "file": "C:/ProgramLab7/gtest/tasks/№7/BeepBoop.cpp",
+  "output": "C:/ProgramLab7/gtest/build/gtests/CMakeFiles/tasks.dir/__/tasks/№7/BeepBoop.cpp.obj"
+},
+{
+  "directory": "C:/ProgramLab7/gtest/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -IC:/ProgramLab7/gtest/../tasks/№3 -IC:/ProgramLab7/gtest/../tasks/№4 -IC:/ProgramLab7/gtest/../tasks/№5 -IC:/ProgramLab7/gtest/../tasks/№6 -IC:/ProgramLab7/gtest/../tasks/№7 -IC:/ProgramLab7/gtest/../tasks/№8 -g -std=gnu++17 -Wall -Wextra -pedantic -Werror -g -o gtests\\CMakeFiles\\tasks.dir\\__\\tasks\\№8\\Tomato.cpp.obj -c C:\\ProgramLab7\\gtest\\tasks\\№8\\Tomato.cpp",
+  "file": "C:/ProgramLab7/gtest/tasks/№8/Tomato.cpp",
+  "output": "C:/ProgramLab7/gtest/build/gtests/CMakeFiles/tasks.dir/__/tasks/№8/Tomato.cpp.obj"
+},
+{
+  "directory": "C:/ProgramLab7/gtest/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -IC:/ProgramLab7/gtest/../tasks/№3 -IC:/ProgramLab7/gtest/../tasks/№4 -IC:/ProgramLab7/gtest/../tasks/№5 -IC:/ProgramLab7/gtest/../tasks/№6 -IC:/ProgramLab7/gtest/../tasks/№7 -IC:/ProgramLab7/gtest/../tasks/№8 -isystem C:/ProgramLab7/gtest/build/_deps/googletest-src/googletest/include -isystem C:/ProgramLab7/gtest/build/_deps/googletest-src/googletest -g -std=gnu++17 -Wall -Wextra -pedantic -Werror -g -o gtests\\CMakeFiles\\tests.dir\\TestFile.cpp.obj -c C:\\ProgramLab7\\gtest\\gtests\\TestFile.cpp",
+  "file": "C:/ProgramLab7/gtest/gtests/TestFile.cpp",
+  "output": "C:/ProgramLab7/gtest/build/gtests/CMakeFiles/tests.dir/TestFile.cpp.obj"
+},
+{
+  "directory": "C:/ProgramLab7/gtest/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -IC:/ProgramLab7/gtest/build/_deps/googletest-src/googlemock/include -IC:/ProgramLab7/gtest/build/_deps/googletest-src/googlemock -isystem C:/ProgramLab7/gtest/build/_deps/googletest-src/googletest/include -isystem C:/ProgramLab7/gtest/build/_deps/googletest-src/googletest -g -std=c++17 -Wall -Wshadow -Werror -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=0 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -Wall -Wextra -pedantic -Werror -g -o _deps\\googletest-build\\googlemock\\CMakeFiles\\gmock.dir\\src\\gmock-all.cc.obj -c C:\\ProgramLab7\\gtest\\build\\_deps\\googletest-src\\googlemock\\src\\gmock-all.cc",
+  "file": "C:/ProgramLab7/gtest/build/_deps/googletest-src/googlemock/src/gmock-all.cc",
+  "output": "C:/ProgramLab7/gtest/build/_deps/googletest-build/googlemock/CMakeFiles/gmock.dir/src/gmock-all.cc.obj"
+},
+{
+  "directory": "C:/ProgramLab7/gtest/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -isystem C:/ProgramLab7/gtest/build/_deps/googletest-src/googlemock/include -isystem C:/ProgramLab7/gtest/build/_deps/googletest-src/googlemock -isystem C:/ProgramLab7/gtest/build/_deps/googletest-src/googletest/include -isystem C:/ProgramLab7/gtest/build/_deps/googletest-src/googletest -g -std=c++17 -Wall -Wshadow -Werror -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=0 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -Wall -Wextra -pedantic -Werror -g -o _deps\\googletest-build\\googlemock\\CMakeFiles\\gmock_main.dir\\src\\gmock_main.cc.obj -c C:\\ProgramLab7\\gtest\\build\\_deps\\googletest-src\\googlemock\\src\\gmock_main.cc",
+  "file": "C:/ProgramLab7/gtest/build/_deps/googletest-src/googlemock/src/gmock_main.cc",
+  "output": "C:/ProgramLab7/gtest/build/_deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/src/gmock_main.cc.obj"
+},
+{
+  "directory": "C:/ProgramLab7/gtest/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -IC:/ProgramLab7/gtest/build/_deps/googletest-src/googletest/include -IC:/ProgramLab7/gtest/build/_deps/googletest-src/googletest -g -std=c++17 -Wall -Wshadow -Werror -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=0 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -Wall -Wextra -pedantic -Werror -g -o _deps\\googletest-build\\googletest\\CMakeFiles\\gtest.dir\\src\\gtest-all.cc.obj -c C:\\ProgramLab7\\gtest\\build\\_deps\\googletest-src\\googletest\\src\\gtest-all.cc",
+  "file": "C:/ProgramLab7/gtest/build/_deps/googletest-src/googletest/src/gtest-all.cc",
+  "output": "C:/ProgramLab7/gtest/build/_deps/googletest-build/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.obj"
+},
+{
+  "directory": "C:/ProgramLab7/gtest/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -isystem C:/ProgramLab7/gtest/build/_deps/googletest-src/googletest/include -isystem C:/ProgramLab7/gtest/build/_deps/googletest-src/googletest -g -std=c++17 -Wall -Wshadow -Werror -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=0 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -Wall -Wextra -pedantic -Werror -g -o _deps\\googletest-build\\googletest\\CMakeFiles\\gtest_main.dir\\src\\gtest_main.cc.obj -c C:\\ProgramLab7\\gtest\\build\\_deps\\googletest-src\\googletest\\src\\gtest_main.cc",
+  "file": "C:/ProgramLab7/gtest/build/_deps/googletest-src/googletest/src/gtest_main.cc",
+  "output": "C:/ProgramLab7/gtest/build/_deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.obj"
+}
+]
